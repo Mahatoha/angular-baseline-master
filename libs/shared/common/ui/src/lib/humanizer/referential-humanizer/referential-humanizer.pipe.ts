@@ -1,6 +1,6 @@
 import { inject, Pipe, PipeTransform } from "@angular/core";
 
-import { REFERENTIAL_HUMANIZER, ReferentialHumanizer } from "@gestion-acte/domain";
+import { REFERENTIAL_HUMANIZER, ReferentialHumanizer } from "@angular-baseline-master/domain";
 
 /**
  * Permet d'afficher le label d'un objet du référentiel

@@ -1,6 +1,6 @@
 import { TestBed } from "@angular/core/testing";
 import { HumanizeReferentielPipe } from "./referential-humanizer.pipe";
-import { REFERENTIAL_HUMANIZER } from "@gestion-acte/domain";
+import { REFERENTIAL_HUMANIZER } from "@angular-baseline-master/domain";
 
 describe("ReferentialHumanizerPipe", () => {
     const fakeReferential: Record<string, string> = {
@@ -18,11 +18,11 @@ describe("ReferentialHumanizerPipe", () => {
                     provide: REFERENTIAL_HUMANIZER,
                     useValue: fakeHumanizerService,
                 },
-                HumanizeReferentielPipe
+                HumanizeReferentielPipe,
             ],
         });
         referentialHumanizerPipe = TestBed.inject(HumanizeReferentielPipe);
-    })
+    });
 
     it("should be able to humanize a referential code", () => {
         // Arrange

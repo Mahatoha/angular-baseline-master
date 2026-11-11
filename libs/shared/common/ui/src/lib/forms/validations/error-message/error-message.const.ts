@@ -5,7 +5,7 @@ import {
     MinError,
     GestionActeErrorMessages,
     RequiredValidationError,
-} from "../gestion-acte-validators.model";
+} from "../angular-baseline-master-validators.model";
 
 export const GA_ERROR_MESSAGES: GestionActeErrorMessages = {
     required: (_: RequiredValidationError) => "Champ obligatoire.",

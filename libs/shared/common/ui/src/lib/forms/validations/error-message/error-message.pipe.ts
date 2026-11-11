@@ -2,8 +2,8 @@ import { inject, Pipe, PipeTransform } from "@angular/core";
 import { ValidationErrors } from "@angular/forms";
 
 import { ERROR_MESSAGES } from "./error-message.token";
+import { GestionActeError, GestionActeErrorMessages } from "../angular-baseline-master-validators.model";
 import { ErrMessages } from "../control-errors.model";
-import { GestionActeError, GestionActeErrorMessages } from "../gestion-acte-validators.model";
 
 // eslint-disable-next-line @angular-eslint/prefer-standalone
 @Pipe({ name: "errorMessages", standalone: false })

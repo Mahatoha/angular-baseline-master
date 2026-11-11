@@ -7,15 +7,15 @@ import { Tooltip } from "@openng/optimus-ui/tooltip";
 
 import { HintComponent } from "./hint.component";
 
-const DIRECTIVE_TEMPLATE: string = '<label class="test-label" [gaHint]="hintValue">{{ contentValue }}</label>';
-const COMPONENT_TEMPLATE: string = '<abm-hint class="test-label" [gaHint]="hintValue">{{ contentValue }}</abm-hint>';
+const DIRECTIVE_TEMPLATE: string = '<label class="test-label" [abmHint]="hintValue">{{ contentValue }}</label>';
+const COMPONENT_TEMPLATE: string = '<abm-hint class="test-label" [abmHint]="hintValue">{{ contentValue }}</abm-hint>';
 
 const DIRECTIVE_TEMPLATE_WITH_REF: string = `
-    <label class="test-label" [gaHint]="myRef">{{ contentValue }}</label>
+    <label class="test-label" [abmHint]="myRef">{{ contentValue }}</label>
     <ng-template #myRef><h1>{{templateRefValue}}</h1></ng-template>
 `;
 const COMPONENT_TEMPLATE_WITH_REF: string = `
-    <abm-hint class="test-label" [gaHint]="myRef">{{ contentValue }}</abm-hint>
+    <abm-hint class="test-label" [abmHint]="myRef">{{ contentValue }}</abm-hint>
     <ng-template #myRef><h1>{{templateRefValue}}</h1></ng-template>
 `;
 

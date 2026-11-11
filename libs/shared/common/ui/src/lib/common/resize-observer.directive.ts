@@ -4,7 +4,7 @@ import { Directive, ElementRef, inject, OnDestroy, OnInit, output } from "@angul
  * Directive permettant d'écouter les modifications de la taille
  * de l'élément hôte.
  */
-@Directive({ selector: "[gaObserveResize]" })
+@Directive({ selector: "[abmObserveResize]" })
 export class ResizeObserverDirective implements OnInit, OnDestroy {
     private readonly elementRef: ElementRef = inject(ElementRef);
 

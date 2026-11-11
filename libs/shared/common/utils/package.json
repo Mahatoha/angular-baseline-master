@@ -1,5 +1,5 @@
 {
-    "name": "@gestion-acte/utils",
+    "name": "@angular-baseline-master/utils",
     "version": "0.0.1",
     "peerDependencies": {
         "@angular/common": "^22.1.8",
@@ -8,10 +8,10 @@
         "@angular/forms": "^22.1.8",
         "@angular/platform-browser": "^22.1.8",
         "@datorama/akita": "^8.0.1",
-        "@gestion-acte/rxjs-operators": "0.0.1",
         "@openng/optimus-ui": "^2.0.0",
         "date-fns": "^4.1.0",
-        "rxjs": "~7.8.0"
+        "rxjs": "~7.8.0",
+        "@angular-baseline-master/rxjs-operators": "0.0.1"
     },
     "sideEffects": false
 }

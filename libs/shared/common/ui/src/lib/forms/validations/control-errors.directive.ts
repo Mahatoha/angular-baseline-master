@@ -33,7 +33,7 @@ export class ControlErrorsDirective implements OnInit, OnDestroy {
     private readonly disposeSignal$ = new Subject<void>();
 
     public ngOnInit(): void {
-        this.renderer.addClass(this.parentElementRef.nativeElement, "gestion-acte-error-message-container");
+        this.renderer.addClass(this.parentElementRef.nativeElement, "angular-baseline-master-error-message-container");
         this.toggleErrorMessage();
     }
 

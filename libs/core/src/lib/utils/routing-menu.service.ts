@@ -1,7 +1,7 @@
 import { inject, Service } from "@angular/core";
 import { Router, Routes } from "@angular/router";
 
-import { ARoutingMenuService } from "@gestion-acte/bootstrap";
+import { ARoutingMenuService } from "@angular-baseline-master/bootstrap";
 import { MenuItem } from "@openng/optimus-ui/api";
 
 export const MAIN_SEGMENTS_COUNTS: number = 2;

@@ -1,6 +1,6 @@
 import { OnDestroy, Service } from "@angular/core";
 
-import { notifyState } from "@gestion-acte/rxjs-operators";
+import { notifyState } from "@angular-baseline-master/rxjs-operators";
 import { Observable, Subject, ReplaySubject, GroupedObservable, MonoTypeOperatorFunction } from "rxjs";
 import { filter, startWith, groupBy, switchMap, shareReplay, takeUntil, delay } from "rxjs/operators";
 

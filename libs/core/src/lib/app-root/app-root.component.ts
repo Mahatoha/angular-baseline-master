@@ -1,15 +1,14 @@
 import { Component, inject, OnDestroy, OnInit } from "@angular/core";
 import { RouterOutlet } from "@angular/router";
 
-import { BreadcrumbComponent, FooterComponent } from "@gestion-acte/ui";
-import { DATE_FORMAT_CALENDAR } from "@gestion-acte/utils";
+import { BreadcrumbComponent, FooterComponent } from "@angular-baseline-master/ui";
+import { DATE_FORMAT_CALENDAR } from "@angular-baseline-master/utils";
 import { TranslateService } from "@ngx-translate/core";
 import { Optimus } from "@openng/optimus-ui/config";
-import { APP_CONFIG, AppConfig } from "@shared/usagers/configuration";
+import { APP_CONFIG, AppConfig } from "@shared/angular-host/configuration";
 import { Subject, takeUntil } from "rxjs";
 
 @Component({
-    selector: "gau-app-root",
     templateUrl: "./app-root.component.html",
     styleUrls: ["./app-root.component.scss"],
     imports: [RouterOutlet, BreadcrumbComponent, FooterComponent],

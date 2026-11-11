@@ -15,7 +15,7 @@ import { GeneratedComponent } from "./generated-component.model";
  * Directive structurelle permettant de créer un composant dans le container
  * hôte.
  */
-@Directive({ selector: "[gaGenerateCmp]" })
+@Directive({ selector: "[abmGenerateCmp]" })
 export class GenerateComponentDirective<T> implements OnDestroy {
     private readonly viewContainerRef: ViewContainerRef = inject(ViewContainerRef);
 

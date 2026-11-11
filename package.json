@@ -1,13 +1,13 @@
 {
-    "name": "@gestion-acte-monorepo/source",
+    "name": "@angular-host/source",
     "version": "0.0.0",
     "license": "MIT",
     "scripts": {
-        "start": "nx serve gestion-acte-usagers --host=127.0.0.1",
-        "build": "npx nx build gestion-acte-usagers --prod",
+        "start": "nx serve angular-host --host=127.0.0.1",
+        "build": "npx nx build angular-host --prod",
         "test": "npx nx run-many --all --target=test",
         "lint": "npx nx run-many --all --target=lint --fix",
-        "api-gen-gestion-acte": "npx nx generate @gestion-acte/generators:open-api-client --apiName=angular-baslie-master --baseUrl=angular-baslie-master-api-local"
+        "api-gen-angular-host": "npx nx generate @angular-host/generators:open-api-client --apiName=angular-host --baseUrl=angular-host-master-api-local"
     },
     "private": true,
     "dependencies": {

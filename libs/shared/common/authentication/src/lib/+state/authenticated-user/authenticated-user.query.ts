@@ -1,6 +1,6 @@
 import { inject, Service } from "@angular/core";
 
-import { AbstractQuery } from "@gestion-acte/utils";
+import { AbstractQuery } from "@angular-baseline-master/utils";
 
 import { AuthenticatedUserStore } from "./_internal/authenticated-user.store";
 import { AuthenticatedUser } from "../../models";

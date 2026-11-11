@@ -1,6 +1,6 @@
 import { FormControl } from "@angular/forms";
 
-import { GestionActeValidators } from "./gestion-acte.validators";
+import { GestionActeValidators } from "./angular-baseline-master.validators";
 
 describe("GestionActeValidators", () => {
     describe("required", () => {
@@ -179,10 +179,7 @@ describe("GestionActeValidators", () => {
             const priority = 4;
             const requiredLength = 5;
             const testValue = "abc";
-            const testControl = new FormControl(
-                testValue,
-                GestionActeValidators.minLength(requiredLength, priority)
-            );
+            const testControl = new FormControl(testValue, GestionActeValidators.minLength(requiredLength, priority));
             const expectedError = { minLength: { requiredLength, actualLength: testValue.length, priority } };
 
             // Assert
@@ -224,10 +221,7 @@ describe("GestionActeValidators", () => {
             const priority = 4;
             const requiredLength = 1;
             const testValue = "abc";
-            const testControl = new FormControl(
-                testValue,
-                GestionActeValidators.maxLength(requiredLength, priority)
-            );
+            const testControl = new FormControl(testValue, GestionActeValidators.maxLength(requiredLength, priority));
             const expectedError = { maxLength: { requiredLength, actualLength: testValue.length, priority } };
 
             // Assert

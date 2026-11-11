@@ -23,7 +23,7 @@ import { IsSubstringPipe } from "../pipes/is-substring/is-substring.pipe";
  */
 @Component({
     // eslint-disable-next-line @angular-eslint/component-selector
-    selector: "nav[gaSidebar]",
+    selector: "nav[abmSidebar]",
     templateUrl: "./sidebar.component.html",
     styleUrls: ["./sidebar.component.scss"],
     imports: [AsyncPipe, IsSubstringPipe, MenuModule],

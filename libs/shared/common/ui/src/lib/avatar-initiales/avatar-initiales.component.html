@@ -1,8 +1,8 @@
 @if ({ config: avatarConfig$ | async }; as avatarConfiguration) {
     @if ({ extras: $safeNavigationMigration(avatarConfiguration.config?.extraAvatars$) | async }; as extraAvatars) {
         <div
-            gaHoverScale
-            gaHoverShadow
+            abmHoverScale
+            abmHoverShadow
             class="circle parent-circle {{ klassesSnl().join(' ') }} {{ sizeClassSnl() }}"
             [class.no-actions]="!avatarConfiguration.config?.mainAvatarAction"
             [style.background-color]="$safeNavigationMigration(avatarConfiguration.config?.backgroundColor)"
@@ -14,7 +14,7 @@
             @for (extra of extraAvatars.extras; track extra; let index = $index; let count = $count) {
                 <div
                     [@slideAvatar]
-                    gaOverlapCircle
+                    abmOverlapCircle
                     [circleIndex]="index"
                     class="circle child-circle {{ sizeClassSnl() }}"
                     [class.call-to-action]="extra.action"

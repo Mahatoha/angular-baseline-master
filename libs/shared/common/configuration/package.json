@@ -1,5 +1,5 @@
 {
-    "name": "@gestion-acte/configuration",
+    "name": "@angular-baseline-master/configuration",
     "version": "0.0.1",
     "peerDependencies": {
         "@angular/core": "^22.1.8",

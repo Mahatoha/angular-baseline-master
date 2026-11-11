@@ -2,7 +2,7 @@ import { HttpErrorResponse, HttpStatusCode } from "@angular/common/http";
 import { inject, Service } from "@angular/core";
 import { Router } from "@angular/router";
 
-import { catchFrontEndError, HandledError } from "@gestion-acte/rxjs-operators";
+import { catchFrontEndError, HandledError } from "@angular-baseline-master/rxjs-operators";
 import { MessageService } from "@openng/optimus-ui/api";
 import { catchError, from, MonoTypeOperatorFunction, Observable } from "rxjs";
 

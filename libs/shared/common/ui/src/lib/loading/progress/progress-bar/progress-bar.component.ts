@@ -10,7 +10,7 @@ import { ProgressService } from "../progress.service";
  */
 @Component({
     // eslint-disable-next-line @angular-eslint/component-selector
-    selector: "div[gaProgressBar]",
+    selector: "div[abmProgressBar]",
     templateUrl: "./progress-bar.component.html",
     imports: [ProgressBarModule],
 })

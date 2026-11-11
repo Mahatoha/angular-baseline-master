@@ -4,11 +4,11 @@ import { TooltipModule } from "@openng/optimus-ui/tooltip";
 
 /**
  * Simple bulle d'aide qui affiche un tooltip au survol.
- * Utiliser la directive [gaHint] pour ajouter l'icone de l'info bulle sur une balise existante.
+ * Utiliser la directive [abmHint] pour ajouter l'icone de l'info bulle sur une balise existante.
  * Utiliser le composant <abm-hint> pour afficher directement l'icone de l'info bulle.
  */
 @Component({
-    selector: "abm-hint, [gaHint]",
+    selector: "abm-hint, [abmHint]",
     templateUrl: "./hint.component.html",
     styleUrls: ["./hint.component.scss"],
     imports: [TooltipModule],

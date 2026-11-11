@@ -1,6 +1,6 @@
 import { Routes } from "@angular/router";
 
-import { BREADCRUMB_CONFIG_SERVICE, BreadcrumbItemsService, ParamsHumanizerPipe } from "@gestion-acte/ui";
+import { BREADCRUMB_CONFIG_SERVICE, BreadcrumbItemsService, ParamsHumanizerPipe } from "@angular-baseline-master/ui";
 import { provideTranslateService } from "@ngx-translate/core";
 import { provideTranslateHttpLoader } from "@ngx-translate/http-loader";
 import { ConfirmationService } from "@openng/optimus-ui/api";

@@ -1,6 +1,6 @@
 import { inject, Service } from "@angular/core";
 
-import { switchMapSignal } from "@gestion-acte/rxjs-operators";
+import { switchMapSignal } from "@angular-baseline-master/rxjs-operators";
 import { Observable } from "rxjs";
 
 import { AuthorizedUserStore } from "./authorized-user.store";

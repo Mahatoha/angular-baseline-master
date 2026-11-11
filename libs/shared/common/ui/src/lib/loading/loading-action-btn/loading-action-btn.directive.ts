@@ -9,7 +9,7 @@ import { ACTION_NOTIFIER, ActionNotifier } from "../../models/action-notifier.mo
  * Directive qui permet d'afficher le loader natif des boutons PrimeNg
  * lorsqu'une action donnée est en cours d'exécution.
  */
-@Directive({ selector: "p-button[gaLoadingBtn], [pButton][gaLoadingBtn]", standalone: true })
+@Directive({ selector: "p-button[abmLoadingBtn], [pButton][abmLoadingBtn]", standalone: true })
 export class LoadingBtnDirective implements OnInit, OnDestroy {
     @Inject(ACTION_NOTIFIER) private readonly actionNotifierService: ActionNotifier = inject(ACTION_NOTIFIER);
     private readonly buttonDirective: ButtonDirective | null = inject(ButtonDirective, { optional: true, self: true });

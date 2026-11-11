@@ -1,13 +1,13 @@
 import { Directive, inject, Input } from "@angular/core";
 
-import { toSelectItems } from "@gestion-acte/utils";
+import { toSelectItems } from "@angular-baseline-master/utils";
 import { SelectItem } from "@openng/optimus-ui/api";
 import { MultiSelect } from "@openng/optimus-ui/multiselect";
 import { Select } from "@openng/optimus-ui/select";
 
 /** Directive qui permet de transformer les options passés à un composant primeNG en liste de {@link SelectItem} */
 @Directive({
-    selector: "p-select[gaToSelectItems], p-multiSelect[gaToSelectItems]",
+    selector: "p-select[abmToSelectItems], p-multiSelect[abmToSelectItems]",
 })
 export class ToSelectItemsDirective<T> {
     private readonly dropDownCmp: Select | null = inject(Select, { optional: true, self: true });

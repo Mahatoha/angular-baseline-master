@@ -2,7 +2,7 @@ import { AbstractControl, ValidatorFn } from "@angular/forms";
 
 import { Subject, distinctUntilChanged, takeUntil } from "rxjs";
 
-import { GestionActeValidators } from "./gestion-acte.validators";
+import { GestionActeValidators } from "./angular-baseline-master.validators";
 
 export function applyMinMaxValidation(
     minControl: AbstractControl<number | null>,

@@ -12,7 +12,7 @@ import { ACTION_NOTIFIER, ActionNotifier } from "../../models/action-notifier.mo
  * lorsque une action donnée est en cours d'exécution.
  */
 @Component({
-    selector: "abm-loading-action-btn, [gaLoadingActionBtn]",
+    selector: "abm-loading-action-btn, [abmLoadingActionBtn]",
     templateUrl: "./loading-action-btn.component.html",
     imports: [AsyncPipe, ButtonModule, SplitButtonModule],
 })

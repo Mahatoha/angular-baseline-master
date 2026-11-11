@@ -1,6 +1,6 @@
 import { TestBed } from "@angular/core/testing";
 import { ParamsHumanizerPipe } from "./params-humanizer.pipe";
-import { PARAMS_HUMANIZER } from "@gestion-acte/domain";
+import { PARAMS_HUMANIZER } from "@angular-baseline-master/domain";
 
 describe("ParamsHumanizerPipe", () => {
     let paramsHumanizerPipe: ParamsHumanizerPipe | null;
@@ -13,11 +13,9 @@ describe("ParamsHumanizerPipe", () => {
         // Arrange
         const receivedValue = "Toto";
         const expectedValue = "Tata";
-        
+
         TestBed.configureTestingModule({
-            providers: [
-                ParamsHumanizerPipe
-            ],
+            providers: [ParamsHumanizerPipe],
         });
         paramsHumanizerPipe = TestBed.inject(ParamsHumanizerPipe);
 
@@ -40,7 +38,7 @@ describe("ParamsHumanizerPipe", () => {
                     provide: PARAMS_HUMANIZER,
                     useValue: { humanizerMap: new Map([[paramKey, () => expectedValue]]) },
                 },
-                ParamsHumanizerPipe
+                ParamsHumanizerPipe,
             ],
         });
         paramsHumanizerPipe = TestBed.inject(ParamsHumanizerPipe);
@@ -68,7 +66,7 @@ describe("ParamsHumanizerPipe", () => {
                         humanizerMap: new Map([[paramKey, () => paramsHumanizerValue]]),
                     },
                 },
-                ParamsHumanizerPipe
+                ParamsHumanizerPipe,
             ],
         });
         paramsHumanizerPipe = TestBed.inject(ParamsHumanizerPipe);
@@ -95,7 +93,7 @@ describe("ParamsHumanizerPipe", () => {
                         humanizerMap: new Map([[paramKey, () => paramsHumanizerValue]]),
                     },
                 },
-                ParamsHumanizerPipe
+                ParamsHumanizerPipe,
             ],
         });
         paramsHumanizerPipe = TestBed.inject(ParamsHumanizerPipe);

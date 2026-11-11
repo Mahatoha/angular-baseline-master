@@ -2,7 +2,7 @@ import { Directive, effect, ElementRef, inject, input, InputSignal, Renderer2 } 
 
 const CIRCLE_SPACING: number = 20;
 
-@Directive({ selector: "[gaOverlapCircle]" })
+@Directive({ selector: "[abmOverlapCircle]" })
 export class OverlapCircleDirective {
     private readonly elementRef: ElementRef = inject(ElementRef);
     private readonly renderer: Renderer2 = inject(Renderer2);

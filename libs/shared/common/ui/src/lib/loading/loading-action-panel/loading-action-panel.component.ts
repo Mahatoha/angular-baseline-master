@@ -14,7 +14,7 @@ import { LoaderComponent } from "../loader/loader.component";
  */
 @Component({
     // eslint-disable-next-line @angular-eslint/component-selector
-    selector: "section[gaLoadingActionPanel]",
+    selector: "section[abmLoadingActionPanel]",
     templateUrl: "./loading-action-panel.component.html",
     styleUrls: ["./loading-action-panel.component.scss"],
     imports: [AsyncPipe, LoaderComponent],

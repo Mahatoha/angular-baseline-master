@@ -7,7 +7,7 @@ import { ShadowDirective } from "../common/shadow";
  * de la classe parente {@link ShadowDirective} au hover
  * sur l'élément hôte.
  */
-@Directive({ selector: "[gaHoverShadow]" })
+@Directive({ selector: "[abmHoverShadow]" })
 export class HoverShadowDirective extends ShadowDirective {
     protected triggerEvent: "mouseenter" = "mouseenter" as const;
     protected unsetEvent: "mouseleave" = "mouseleave" as const;

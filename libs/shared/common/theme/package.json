@@ -1,5 +1,5 @@
 {
-    "name": "@gestion-acte/theme",
+    "name": "@angular-baseline-master/theme",
     "version": "0.0.1",
     "peerDependencies": {
         "@openng/optimus-ui-themes": "^2.0.0"

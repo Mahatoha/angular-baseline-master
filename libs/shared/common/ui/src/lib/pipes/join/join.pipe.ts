@@ -1,6 +1,6 @@
 import { Pipe, PipeTransform } from "@angular/core";
 
-import { TextUtils } from "@gestion-acte/utils";
+import { TextUtils } from "@angular-baseline-master/utils";
 
 @Pipe({
     standalone: true,

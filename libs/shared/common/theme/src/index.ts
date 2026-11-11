@@ -1,1 +1,1 @@
-export { default } from "./lib/gestion-acte.theme";
+export { default } from "./lib/angular-baseline-master.theme";

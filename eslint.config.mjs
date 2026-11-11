@@ -33,12 +33,8 @@ export default [
                             onlyDependOnLibsWithTags: ["*"],
                         },
                         {
-                            sourceTag: "scope:agents",
-                            onlyDependOnLibsWithTags: ["scope:agents", "scope:common"],
-                        },
-                        {
-                            sourceTag: "scope:usagers",
-                            onlyDependOnLibsWithTags: ["scope:usagers", "scope:common"],
+                            sourceTag: "scope:angular-host",
+                            onlyDependOnLibsWithTags: ["scope:angular-host", "scope:common"],
                         },
                         {
                             sourceTag: "scope:common",

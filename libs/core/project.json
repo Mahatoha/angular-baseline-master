@@ -1,10 +1,10 @@
 {
     "name": "core",
     "$schema": "../../node_modules/nx/schemas/project-schema.json",
-    "sourceRoot": "libs/core/usagers/src",
+    "sourceRoot": "libs/core/angular-host/src",
     "prefix": "apm",
     "projectType": "library",
-    "tags": ["scope:core"],
+    "tags": ["type:feature", "scope:angular-host"],
     "targets": {
         "test": {
             "executor": "@nx/jest:jest",

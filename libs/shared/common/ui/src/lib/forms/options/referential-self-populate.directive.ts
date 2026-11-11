@@ -32,7 +32,7 @@ interface ReferentialQuery {
 
 export const REFERENTIAL_QUERY: InjectionToken<ReferentialQuery> = new InjectionToken("referentialQuerySelfPopulate");
 
-@Directive({ selector: "p-select[gaSelfPopulate], p-multiSelect[gaSelfPopulate], p-selectButton[gaSelfPopulate]" })
+@Directive({ selector: "p-select[abmSelfPopulate], p-multiSelect[abmSelfPopulate], p-selectButton[abmSelfPopulate]" })
 export class ReferentialSelfPopulateDirective implements OnChanges, OnDestroy {
     private readonly referentiel: ReferentialQuery = inject(REFERENTIAL_QUERY);
     private readonly selectCmp: Select | null = inject(Select, { optional: true, self: true });

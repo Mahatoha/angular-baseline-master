@@ -1,7 +1,7 @@
 import { ValidationErrors } from "@angular/forms";
 
 import { ErrorMessagesPipe } from "./error-message.pipe";
-import { GestionActeErrorMessages } from "../gestion-acte-validators.model";
+import { GestionActeErrorMessages } from "../angular-baseline-master-validators.model";
 import { GA_ERROR_MESSAGES } from "./error-message.const";
 import { TestBed } from "@angular/core/testing";
 import { ERROR_MESSAGES } from "./error-message.token";
@@ -11,10 +11,7 @@ describe("ErrorMessagePipe", () => {
 
     beforeEach(() => {
         TestBed.configureTestingModule({
-            providers: [
-                { provide: ERROR_MESSAGES, useValue: GA_ERROR_MESSAGES},
-                ErrorMessagesPipe
-            ],
+            providers: [{ provide: ERROR_MESSAGES, useValue: GA_ERROR_MESSAGES }, ErrorMessagesPipe],
         });
         errorMessagePipe = TestBed.inject(ErrorMessagesPipe);
     });

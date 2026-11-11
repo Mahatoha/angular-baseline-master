@@ -10,7 +10,7 @@ import {
     MinLengthValidationError,
     MinValidationError,
     RequiredValidationError,
-} from "./gestion-acte-validators.model";
+} from "./angular-baseline-master-validators.model";
 
 @Service({ autoProvided: false })
 export class GestionActeValidators extends ARegionSudValidators {

@@ -1,7 +1,7 @@
 import { Injector, inject, Service } from "@angular/core";
 import { Router, UrlTree } from "@angular/router";
 
-import { filterUndefined } from "@gestion-acte/rxjs-operators";
+import { filterUndefined } from "@angular-baseline-master/rxjs-operators";
 import { concat, defer, of } from "rxjs";
 import { Observable } from "rxjs/internal/Observable";
 

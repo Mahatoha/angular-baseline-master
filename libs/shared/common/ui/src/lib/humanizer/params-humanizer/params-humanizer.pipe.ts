@@ -1,6 +1,6 @@
 import { Pipe, PipeTransform, inject } from "@angular/core";
 
-import { PARAMS_HUMANIZER, ParamsHumanizer, ParamsHumanizerFn } from "@gestion-acte/domain";
+import { PARAMS_HUMANIZER, ParamsHumanizer, ParamsHumanizerFn } from "@angular-baseline-master/domain";
 
 /**
  * Pipe permettant de transformer la valeur passée en entrée en un libellé en se basant sur la fonction de transformation passée en paramètre ou une fonction parmi celles injectées dans le constructeur.

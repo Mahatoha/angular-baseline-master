@@ -1,3 +1,3 @@
-import baseConfig from "../../eslint-angular-usagers.config.mjs";
+import baseConfig from "../../eslint-angular-angular-host.config.mjs";
 
 export default [...baseConfig];
