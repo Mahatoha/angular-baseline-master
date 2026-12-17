@@ -2,7 +2,7 @@
     "name": "shared-angular-host-configuration",
     "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
     "sourceRoot": "libs/shared/angular-host/configuration/src",
-    "prefix": "gau",
+    "prefix": "agh",
     "projectType": "library",
     "tags": ["scope:angular-host", "scope:shared", "type:domain"],
     "targets": {

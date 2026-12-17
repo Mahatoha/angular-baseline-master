@@ -7,7 +7,7 @@ import { APP_CONFIG, AppConfig } from "@shared/angular-host/configuration";
 import { Observable } from "rxjs";
 
 @Component({
-    selector: "abm-app-host",
+    selector: "agh-app-host",
     imports: [RouterOutlet, SplashScreenComponent, AsyncPipe],
     template: `@if (isLoadingData$ | async) {
             <abm-splash-screen [appTitle]="appTitle" />

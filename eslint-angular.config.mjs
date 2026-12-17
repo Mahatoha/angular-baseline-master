@@ -1,7 +1,7 @@
 import nx from "@nx/eslint-plugin";
 import baseConfig from "./eslint.config.mjs";
 
-export default [
+export const angularConfig = (prefix) => [
     ...nx.configs["flat/angular"],
     ...nx.configs["flat/angular-template"],
     ...baseConfig,
@@ -19,7 +19,7 @@ export default [
                 "error",
                 {
                     type: "attribute",
-                    prefix: "abm",
+                    prefix,
                     style: "camelCase",
                 },
             ],
@@ -27,7 +27,7 @@ export default [
                 "error",
                 {
                     type: "element",
-                    prefix: "abm",
+                    prefix,
                     style: "kebab-case",
                 },
             ],
@@ -45,3 +45,5 @@ export default [
         },
     },
 ];
+
+export default angularConfig("abm");

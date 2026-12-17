@@ -2,7 +2,7 @@
     "name": "angular-host",
     "$schema": "../node_modules/nx/schemas/project-schema.json",
     "projectType": "application",
-    "prefix": "abm",
+    "prefix": "agh",
     "sourceRoot": "app/src",
     "tags": ["type:feature", "scope:angular-host"],
     "targets": {

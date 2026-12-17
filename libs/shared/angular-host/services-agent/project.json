@@ -2,7 +2,7 @@
     "name": "shared-angular-host-services-agent",
     "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
     "sourceRoot": "libs/shared/angular-host/services-agent/src",
-    "prefix": "gau",
+    "prefix": "agh",
     "projectType": "library",
     "tags": ["scope:angular-host", "scope:shared", "type:domain"],
     "targets": {

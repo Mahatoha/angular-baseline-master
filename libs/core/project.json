@@ -2,7 +2,7 @@
     "name": "core",
     "$schema": "../../node_modules/nx/schemas/project-schema.json",
     "sourceRoot": "libs/core/angular-host/src",
-    "prefix": "apm",
+    "prefix": "agh",
     "projectType": "library",
     "tags": ["type:feature", "scope:angular-host"],
     "targets": {

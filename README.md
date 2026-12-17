@@ -11,7 +11,7 @@ Lancer l'application (TODO)
 - Angular : https://angular.dev/
 - Nx : Une introduction à Nx https://nx.dev/getting-started/intro
 - Store : https://opensource.salesforce.com/akita/
-- PrimeNg : https://primeng.org/
+- OpenNG UI : https://www.npmjs.com/package/@openng/optimus-ui
 
 # Introduction
 L’architecture choisie pour la partie Front de l’application est conçue autour d’Angular (v20) et adopte une structure s’articulant autour d’un workspace Nx structurant un monorepo. Ce choix, outre qu’il semble être une des meilleures options techniques à cette heure, permet de décomposer l’application en sous-parties de tailles variables ayant un minimum de dépendances entre elles pour une meilleure réutilisabilité et une maintenance simplifiée. Un workspace Nx étant agnostique des technologies utilisées, cette organisation permet aussi d’enrichir l’application avec des briques construites à l’aide d’autres Frameworks (React.js, Vue.js, etc..), voire simplement en javascript/html tout en gardant exactement la même structure et les mêmes pratiques de développement. Cette organisation, de type monorepo, donnera aussi l’opportunité, si le besoin se manifeste, d’écrire d’autres applications liées ou totalement indépendantes au sein du même workspace, en réutilisant les briques logicielles qui sont organisées sous formes de librairies.
